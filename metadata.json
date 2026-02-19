@@ -1,0 +1,7 @@
+{
+  "name": "Smart Crop",
+  "description": "An intelligent farming assistant that suggests the best crops based on soil, season, and location.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
